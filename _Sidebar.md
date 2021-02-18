@@ -1,4 +1,4 @@
-![BUSCAMINAS](https://banner2.kisspng.com/20180616/jix/kisspng-computer-icons-icon-design-clip-art-minesweeper-5b25d6b6f288e1.5380993515292064549934.jpg)
+![BUSCAMINAS]((https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.climbingbusinessjournal.com%2Fwhat-happened-to-the-speed-holds%2F&psig=AOvVaw3VvqQcroCJnqN6470-AmqB&ust=1613765011293000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjMhKyd9O4CFQAAAAAdAAAAABAD))
 * [Pagina del Autor](https://github.com/AdrianGomezMartin)
 * [Manual de Usuario](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario)
 * [Guía de instalacion](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Guia-de-Instalacion)
