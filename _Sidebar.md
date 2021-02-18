@@ -1,5 +1,5 @@
 ![BUSCAMINAS](https://github.com/acrespoc07/speedClimbing/blob/main/presasjuego.PNG)
 * [Pagina del Autor](https://github.com/acrespoc07)
-* [Manual de Usuario](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario)
-* [Guía de instalacion](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Guia-de-Instalacion)
+* [Manual de Usuario]()
+* [Guía de instalacion]()
 * [Google](https://www.google.es)
