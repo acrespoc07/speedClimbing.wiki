@@ -1,0 +1,5 @@
+![BUSCAMINAS](https://banner2.kisspng.com/20180616/jix/kisspng-computer-icons-icon-design-clip-art-minesweeper-5b25d6b6f288e1.5380993515292064549934.jpg)
+* [Pagina del Autor](https://github.com/AdrianGomezMartin)
+* [Manual de Usuario](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario)
+* [Guía de instalacion](https://github.com/AdrianGomezMartin/PracticaBuscaminas-BASE18-19/wiki/Guia-de-Instalacion)
+* [Google](https://www.google.es)
